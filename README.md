@@ -1,6 +1,6 @@
-# SAÉ3.AdminCloud.04 — Scripts de la maquette Big Bredele Factory
+# SAÉ3.AdminCloud.04 : scripts de la maquette Big Bredele Factory
 
-David Valadares et Paul Beaucamp — IUT, Université de Haute-Alsace — BUT R&T, parcours Administration système et Cloud — 2026-2027.
+David Valadares et Paul Beaucamp, IUT, Université de Haute-Alsace, BUT R&T, parcours Administration système et Cloud, 2026-2027.
 
 Ces scripts montent la maquette Hyper-V décrite dans notre dossier technique : un Windows Server 2025 avec Hyper-V imbriqué, un pare-feu OPNsense (FW-01) et 4 VM Debian 13 (WEB-01 PrestaShop 9.2.1, ERP-01 Odoo 20, DB-01 MariaDB 11.8 et PostgreSQL 17, OPS-01 journaux et sauvegardes Borg).
 
